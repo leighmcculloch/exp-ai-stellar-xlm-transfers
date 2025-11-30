@@ -1,0 +1,5 @@
+{
+  "tasks": {
+    "monitor": "deno run --allow-net stellar_transfers.ts"
+  }
+}
